@@ -1,0 +1,1 @@
+The in-game menu uses the user-provided reference image as its full-screen visual base. The exact CREEPER CLIENT lettering and the two Creeper mascots are preserved in the texture. The central module cards, tabs and states are drawn interactively by the mod.

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "creeper_client",
+  "version": "${version}",
+  "name": "CREEPER CLIENT",
+  "description": "A Creeper-themed client-side utility menu for Minecraft Java 26.3.",
+  "authors": ["Creeper Client"],
+  "license": "MIT",
+  "environment": "client",
+  "icon": "assets/creeper_client/icon.png",
+  "entrypoints": {
+    "client": [
+      "com.creeperclient.CreeperClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.169.4"
+  }
+}
